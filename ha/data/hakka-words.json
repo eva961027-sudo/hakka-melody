@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "note": "示範資料格式。讀音未經腔調顧問核對，所有拼音均標為 pending；請取得可信來源後再標示 verified。",
+  "words": [
+    {"id":"hello","hanzi":"你好","category":"日常問候","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Hello","mandarinPinyin":"nǐ hǎo","zhuyin":"ㄋㄧˇ ㄏㄠˇ","source":null},
+    {"id":"thank-you","hanzi":"多謝","category":"日常問候","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Thank you","mandarinPinyin":"duō xiè","zhuyin":"ㄉㄨㄛ ㄒㄧㄝˋ","source":null},
+    {"id":"goodbye","hanzi":"再會","category":"日常問候","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"海陸腔（待核對）","english":"Goodbye","mandarinPinyin":"zài huì","zhuyin":"ㄗㄞˋ ㄏㄨㄟˋ","source":null},
+    {"id":"family","hanzi":"屋下人","category":"家庭","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Family","mandarinPinyin":"wū xià rén","zhuyin":"ㄨ ㄒㄧㄚˋ ㄖㄣˊ","source":null},
+    {"id":"mother","hanzi":"阿姆","category":"家庭","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Mother","mandarinPinyin":"ā mǔ","zhuyin":"ㄚ ㄇㄨˇ","source":null},
+    {"id":"father","hanzi":"阿爸","category":"家庭","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"海陸腔（待核對）","english":"Father","mandarinPinyin":"ā bà","zhuyin":"ㄚ ㄅㄚˋ","source":null},
+    {"id":"home","hanzi":"屋家","category":"生活","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Home; house","mandarinPinyin":"wū jiā","zhuyin":"ㄨ ㄐㄧㄚ","source":null},
+    {"id":"tea","hanzi":"茶","category":"飲食","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Tea","mandarinPinyin":"chá","zhuyin":"ㄔㄚˊ","source":null},
+    {"id":"pounded-tea","hanzi":"擂茶","category":"飲食","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"海陸腔（待核對）","english":"Pounded tea","mandarinPinyin":"léi chá","zhuyin":"ㄌㄟˊ ㄔㄚˊ","source":null},
+    {"id":"rice","hanzi":"飯","category":"飲食","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Cooked rice; meal","mandarinPinyin":"fàn","zhuyin":"ㄈㄢˋ","source":null},
+    {"id":"mountain","hanzi":"山","category":"自然風景","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Mountain","mandarinPinyin":"shān","zhuyin":"ㄕㄢ","source":null},
+    {"id":"water","hanzi":"水","category":"自然風景","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"海陸腔（待核對）","english":"Water","mandarinPinyin":"shuǐ","zhuyin":"ㄕㄨㄟˇ","source":null},
+    {"id":"sun","hanzi":"日頭","category":"自然風景","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Sun","mandarinPinyin":"rì tóu","zhuyin":"ㄖˋ ㄊㄡˊ","source":null},
+    {"id":"song","hanzi":"山歌","category":"文化","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"四縣腔（待核對）","english":"Mountain song","mandarinPinyin":"shān gē","zhuyin":"ㄕㄢ ㄍㄜ","source":null},
+    {"id":"happy","hanzi":"歡喜","category":"情感","hakkaPinyin":{"value":null,"system":"臺灣客語拼音方案（待採用來源確認）","status":"pending"},"dialect":"海陸腔（待核對）","english":"Happy; joyful","mandarinPinyin":"huān xǐ","zhuyin":"ㄏㄨㄢ ㄒㄧˇ","source":null}
+  ]
+}
