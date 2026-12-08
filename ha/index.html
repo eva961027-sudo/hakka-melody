@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e5">
+  <meta name="description" content="客韻・Hakka Melody：讓客語文化遇見 AI 音樂。查詢客語詞彙，探索文化，收集歌曲創作靈感。">
+  <title>客韻・Hakka Melody</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="客韻首頁"><span class="brand-mark" aria-hidden="true">客</span><span>客韻<small>HAKKA MELODY</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="開啟導覽選單">☰</button>
+    <nav id="primary-nav" aria-label="主要導覽"><a href="#home">首頁</a><a href="#dictionary">拼音查詢</a><a href="#create">歌曲創作</a><a href="#culture">客家文化</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow">ROOTED IN CULTURE · MADE FOR TOMORROW</p><h1 id="hero-title">客韻<span>Hakka Melody</span></h1><p class="hero-subtitle">讓客語文化遇見 AI 音樂</p><p class="hero-text">從山歌的悠揚、茶園的層疊，到一句熟悉的客家話，讓文化成為創作的起點。探索詞彙，寫下屬於自己的旋律故事。</p><div class="hero-actions"><a class="button button-primary" href="#create">開始創作靈感 <span aria-hidden="true">↗</span></a><a class="text-link" href="#dictionary">探索客語詞彙 →</a></div><p class="hero-note">✦ 靈感由本頁產生，音樂請使用你選擇的音樂工具製作。</p></div>
+      <div class="hero-art" role="img" aria-label="以 CSS 插畫描繪的客家茶園山巒與夕陽"><div class="sun"></div><span class="bird bird-one" aria-hidden="true">⌁</span><span class="bird bird-two" aria-hidden="true">⌁</span><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div><div class="terrace terrace-one"></div><div class="terrace terrace-two"></div><div class="terrace terrace-three"></div><div class="art-label">山歌 · 茶香</div><div class="art-stamp" aria-hidden="true">客家<br>風土</div><div class="art-caption">山巒之間，歌聲流轉</div></div>
+    </section>
+    <section class="section dictionary-section" id="dictionary" aria-labelledby="dictionary-title"><div class="section-heading"><div><p class="eyebrow">WORDS &amp; PRONUNCIATION</p><h2 id="dictionary-title">客語詞彙，<em>一查就懂</em></h2></div><p>搜尋示範詞彙，查看客語漢字、拼音、英文翻譯與華語對照。示範讀音皆標示待核對，正式使用前請由熟悉該腔調的人士確認。</p></div>
+      <div class="dictionary-panel"><form id="word-search-form" class="search-controls" role="search"><label class="search-box"><span class="sr-only">搜尋詞彙</span><span aria-hidden="true">⌕</span><input id="word-search" type="search" placeholder="搜尋漢字、拼音或翻譯…" autocomplete="off"></label><label class="select-label" for="category-filter">分類</label><select id="category-filter"><option value="all">所有分類</option></select><button class="button button-outline" id="clear-search" type="button">清除條件</button></form><p class="result-count" id="result-count" aria-live="polite">載入詞彙中…</p><div id="word-list" class="word-grid" aria-live="polite"></div><noscript><p class="notice">請啟用 JavaScript，才能使用詞彙搜尋功能。</p></noscript><p id="word-error" class="notice error" hidden>詞彙資料載入失敗。請透過本機 HTTP 伺服器開啟網站。</p><p class="data-note">資料為格式示範，拼音尚未經語言專家核對；請勿作為發音標準。</p></div>
+    </section>
+    <section class="section create-section" id="create" aria-labelledby="create-title"><div class="section-heading"><div><p class="eyebrow">SONGWRITING STUDIO</p><h2 id="create-title">收集靈感，<em>寫一首新歌</em></h2></div><p>選擇主題、曲風與情緒，產生一份歌曲草稿和英文音樂 Prompt。結果可重新產生，也可複製到你使用的音樂工具。</p></div>
+      <div class="studio-layout"><form id="idea-form" class="studio-controls"><label for="theme-select">歌曲主題</label><select id="theme-select"><option value="山歌與故鄉">山歌與故鄉</option><option value="祖孫的記憶">祖孫的記憶</option><option value="茶園晨光">茶園晨光</option><option value="擂茶相聚">擂茶相聚</option><option value="節慶團圓">節慶團圓</option><option value="山城戀曲">山城戀曲</option><option value="custom">自訂主題</option></select><label class="custom-theme-label" for="custom-theme" hidden>輸入自訂主題</label><input id="custom-theme" maxlength="40" placeholder="寫下一個主題" hidden><label for="genre-select">曲風</label><select id="genre-select"><option value="民謠">民謠</option><option value="流行">流行</option><option value="抒情">抒情</option><option value="搖滾">搖滾</option></select><label for="mood-select">歌曲情緒</label><select id="mood-select"><option value="溫暖">溫暖</option><option value="懷舊">懷舊</option><option value="快樂">快樂</option><option value="感動">感動</option></select><button class="button button-primary generate-button" type="submit">產生創作靈感 ✦</button><p class="control-hint">每次產生都會隨機挑選一組草稿。</p></form>
+        <div class="idea-output" aria-live="polite" aria-atomic="true"><div class="output-topline"><span class="output-tag">YOUR NEXT SONG</span><button id="regenerate-idea" class="refresh-button" type="button" aria-label="重新產生創作靈感">↻ 重新產生</button></div><h3 id="idea-title">山歌與故鄉 · 民謠</h3><p id="idea-context" class="idea-context">把熟悉的山路唱成一封寄給故鄉的信。</p><div class="lyric-block"><span>VERSE · 主歌草稿</span><p id="idea-verse"></p></div><div class="lyric-block chorus"><span>CHORUS · 副歌草稿</span><p id="idea-chorus"></p></div><p class="draft-note">此處是創作靈感草稿，可依腔調、語感與個人經驗調整。</p></div></div>
+      <div class="prompt-card"><div class="prompt-heading"><div><span class="output-tag">AI MUSIC PROMPT</span><h3>帶著客家聲音，前往你的音樂工具</h3></div><button id="copy-prompt" class="button button-light" type="button"><span aria-hidden="true">▣</span> 複製 Prompt</button></div><p class="prompt-explainer">Prompt 會依目前所選主題、曲風和情緒即時更新。</p><pre id="music-prompt" class="prompt-text"></pre><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p><p class="prompt-disclaimer">本網站只提供靈感與文字 Prompt，不會直接產生音樂。</p></div>
+    </section>
+    <section class="section culture-section" id="culture" aria-labelledby="culture-title"><div class="section-heading"><div><p class="eyebrow">CULTURE &amp; EVERYDAY LIFE</p><h2 id="culture-title">生活裡的<em>客家文化</em></h2></div><p>從歌謠、茶香到季節節慶，一起認識客家文化在日常生活中的樣貌。</p></div><div class="culture-grid">
+      <article class="culture-card"><div class="culture-art culture-song" aria-hidden="true"><span>♪</span><i>♫</i><b>山</b></div><div class="culture-body"><span class="culture-index">01 · 山歌傳唱</span><h3>客家山歌</h3><p>山歌常以自然景物與生活情感入詞，旋律悠長、轉音鮮明。不同地區與腔調各有特色，是以歌聲交流記憶的傳統。</p><a href="#create" class="card-link">以歌聲延伸靈感 →</a></div></article>
+      <article class="culture-card"><div class="culture-art culture-tea" aria-hidden="true"><span class="tea-bowl">◡</span><span class="tea-leaf">❧</span></div><div class="culture-body"><span class="culture-index">02 · 茶香日常</span><h3>擂茶</h3><p>擂茶以茶葉、穀物與堅果等材料研磨沖調。家人朋友圍坐擂茶、分享點心，也讓款待與相聚成為日常風景。</p><a href="#dictionary" class="card-link">探索客語詞彙 →</a></div></article>
+      <article class="culture-card"><div class="culture-art culture-fields" aria-hidden="true"><div class="field-sun"></div><div class="field-lines"></div></div><div class="culture-body"><span class="culture-index">03 · 山城風土</span><h3>茶園與山城</h3><p>丘陵茶園、蜿蜒山路與聚落共同構成許多客庄的風景。季節、土地和勞作的記憶，也常成為歌謠與故事的題材。</p><a href="#create" class="card-link">寫下土地的故事 →</a></div></article>
+      <article class="culture-card"><div class="culture-art culture-festival" aria-hidden="true"><span>✺</span><i>✦</i><b>團圓</b></div><div class="culture-body"><span class="culture-index">04 · 歲時相聚</span><h3>傳統節慶</h3><p>各地客庄依地方習俗舉辦歲時活動與節慶，親友返鄉相聚、共享飲食與表演，展現多元而豐富的地方文化。</p><a href="#create" class="card-link">收集節慶靈感 →</a></div></article>
+    </div></section>
+    <section class="closing-banner"><p>一段旋律，一份記憶</p><h2>讓客家文化，在你的創作裡繼續迴響</h2><a href="#create" class="button button-light">開始收集靈感 ↗</a></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">客</span><span>客韻<small>HAKKA MELODY</small></span></a><p>聽見土地，寫下自己的旋律。</p><span>© <span id="year"></span> 客韻・Hakka Melody</span></footer>
+</body>
+</html>
